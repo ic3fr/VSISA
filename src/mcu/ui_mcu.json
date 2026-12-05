@@ -1,0 +1,15 @@
+{
+ "fr": {"settings": "Réglages", "speaker": "Haut-parleur", "back": "Liste", "sheet": "Fiche", "nosd": "Carte SD : dossier /vsisa introuvable", "hold": "Appui 5 s : lanceur", "bt": "Bluetooth", "listen": "Écouter"},
+ "en": {"settings": "Settings", "speaker": "Speaker", "back": "List", "sheet": "Sheet", "nosd": "SD card: /vsisa folder not found", "hold": "Hold 5 s: launcher", "bt": "Bluetooth", "listen": "Listen"},
+ "es": {"settings": "Ajustes", "speaker": "Altavoz", "back": "Lista", "sheet": "Ficha", "nosd": "Tarjeta SD: carpeta /vsisa no encontrada", "hold": "Pulsar 5 s: lanzador", "bt": "Bluetooth", "listen": "Escuchar"},
+ "de": {"settings": "Einstellungen", "speaker": "Lautsprecher", "back": "Liste", "sheet": "Blatt", "nosd": "SD-Karte: Ordner /vsisa fehlt", "hold": "5 s halten: Starter", "bt": "Bluetooth", "listen": "Anhören"},
+ "nl": {"settings": "Instellingen", "speaker": "Luidspreker", "back": "Lijst", "sheet": "Fiche", "nosd": "SD-kaart: map /vsisa niet gevonden", "hold": "5 s ingedrukt: starter", "bt": "Bluetooth", "listen": "Luisteren"},
+ "cs": {"settings": "Nastavení", "speaker": "Reproduktor", "back": "Seznam", "sheet": "List", "nosd": "Karta SD: složka /vsisa nenalezena", "hold": "Podržet 5 s: spouštěč", "bt": "Bluetooth", "listen": "Poslech"},
+ "pt": {"settings": "Definições", "speaker": "Altifalante", "back": "Lista", "sheet": "Ficha", "nosd": "Cartão SD: pasta /vsisa não encontrada", "hold": "Premir 5 s: lançador", "bt": "Bluetooth", "listen": "Ouvir"},
+ "it": {"settings": "Impostazioni", "speaker": "Altoparlante", "back": "Elenco", "sheet": "Scheda", "nosd": "Scheda SD: cartella /vsisa non trovata", "hold": "Tenere 5 s: launcher", "bt": "Bluetooth", "listen": "Ascolta"},
+ "pl": {"settings": "Ustawienia", "speaker": "Głośnik", "back": "Lista", "sheet": "Karta", "nosd": "Karta SD: brak folderu /vsisa", "hold": "Przytrzymaj 5 s: menu", "bt": "Bluetooth", "listen": "Słuchaj"},
+ "ru": {"settings": "Настройки", "speaker": "Динамик", "back": "Список", "sheet": "Карточка", "nosd": "Карта SD: папка /vsisa не найдена", "hold": "Удерж. 5 с: меню", "bt": "Bluetooth", "listen": "Слушать"},
+ "uk": {"settings": "Налаштування", "speaker": "Динамік", "back": "Список", "sheet": "Картка", "nosd": "Карта SD: теку /vsisa не знайдено", "hold": "Утрим. 5 с: меню", "bt": "Bluetooth", "listen": "Слухати"},
+ "zh": {"settings": "设置", "speaker": "扬声器", "back": "列表", "sheet": "卡片", "nosd": "SD 卡：找不到 /vsisa 文件夹", "hold": "长按 5 秒：启动器", "bt": "蓝牙", "listen": "收听"},
+ "ja": {"settings": "設定", "speaker": "スピーカー", "back": "一覧", "sheet": "シート", "nosd": "SD カード：/vsisa フォルダがありません", "hold": "5 秒長押し：ランチャー", "bt": "Bluetooth", "listen": "聴く"}
+}
