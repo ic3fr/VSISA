@@ -50,6 +50,19 @@ Radio signals (AM, FM, AIS, LoRa…) are shown as on an SDR screen, around a sim
 
 The language is picked automatically from your browser; the menu lets you change it.
 
+## On the NiceMCU-32S board (ESP32, 2.8" screen)
+VSISA is also an app for the **NiceMCU-32S-DEV 2.8" IPS** board, started from ICE BOOT
+([ic3fr/icemcu-visio](https://github.com/ic3fr/icemcu-visio), firmware `vsisa-x.y.bin`).
+Everything that does not fit in the ESP32 is on the microSD card, folder `/vsisa` (about 60 MB):
+sounds of the 78 signals (same generators as the page, 3 variants), precomputed footprint and
+waterfall, sheets and interface in the 13 languages, fonts. To build it:
+
+```bash
+python3 src/mcu/build_sd.py        # -> dist/sd/vsisa, copy it to the root of the SD card
+```
+
+(Node.js + Playwright, Python 3 + Pillow, DejaVu Sans and WenQuanYi Zen Hei fonts.)
+
 ## Counter
 The online page counts visits (once per browser session) and plays with [Abacus](https://v2.jasoncameron.dev/abacus), a free counting service with no cookies and no personal data stored. The totals are shown at the bottom of the page and in the badges above. The downloaded copy (offline) counts nothing.
 

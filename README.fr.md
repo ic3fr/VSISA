@@ -49,6 +49,19 @@ Les signaux radio (AM, FM, AIS, LoRa…) sont montrés comme sur l'écran d'un S
 
 La langue est choisie automatiquement selon le navigateur ; le menu permet d'en changer. Le bouton **Mode nuit** passe toute la page en nuances de rouge pour garder la vision de nuit (le choix est retenu).
 
+## Sur la carte NiceMCU-32S (ESP32, écran 2,8")
+VSISA existe aussi en application pour la carte **NiceMCU-32S-DEV 2,8" IPS**, lancée par ICE BOOT
+(dépôt [ic3fr/icemcu-visio](https://github.com/ic3fr/icemcu-visio), firmware `vsisa-x.y.bin`).
+Tout ce qui ne tient pas dans l'ESP32 est sur la carte microSD, dossier `/vsisa` (environ 60 Mo) :
+sons des 78 signaux (mêmes générateurs que la page, 3 variantes), empreinte et waterfall calculés
+d'avance, fiches et interface dans les 13 langues, polices. Pour le fabriquer :
+
+```bash
+python3 src/mcu/build_sd.py        # -> dist/sd/vsisa, à copier à la racine de la carte SD
+```
+
+(Node.js + Playwright, Python 3 + Pillow, polices DejaVu Sans et WenQuanYi Zen Hei.)
+
 ## Compteur
 La page en ligne compte les visites (une fois par session de navigateur) et les écoutes avec [Abacus](https://v2.jasoncameron.dev/abacus), un service de comptage gratuit, sans cookie et sans donnée personnelle conservée. Les totaux s'affichent en bas de la page et dans les badges ci-dessus. La copie téléchargée (hors ligne) ne compte rien.
 

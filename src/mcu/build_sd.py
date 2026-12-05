@@ -14,6 +14,7 @@
 #   sig/<id>_<v>.spc          empreinte et waterfall calcules d'avance (render.mjs)
 #   lang/langs.txt            code, nom, police de chaque langue
 #   lang/<l>/ui.txt           textes de l'interface et noms des groupes
+#   lang/<l>/names.txt        nom et sigle de chaque signal (liste)
 #   lang/<l>/<id>.txt         fiche de chaque signal (nom, titre, principe, ecran, details)
 #   font/<police>.vlw         polices lissees (TFT_eSPI), avec seulement les caracteres utilises
 #   web/index.html            la page complete (pour un telephone, plus tard en WiFi)
@@ -92,6 +93,7 @@ def main():
     for l, name in LANGS:
         d, fam = data[l], FONT_OF.get(l, "latin")
         chars = used.setdefault(fam, set(BASE))
+        chars.update(name)                                       # nom de la langue (reglages)
         os.makedirs(os.path.join(V, "lang", l))
         ui = dict(fr["ui"]); ui.update(d.get("ui", {}))
         ui.update(ui_mcu["fr"]); ui.update(ui_mcu[l])
@@ -100,8 +102,10 @@ def main():
         txt = "\n".join(lines) + "\n"
         open(os.path.join(V, "lang", l, "ui.txt"), "w", encoding="utf-8").write(txt)
         chars.update(txt)
+        names = []
         for mid in ids:
             f0 = fr["modes"][mid]; o = dict(f0); o.update(d.get("modes", {}).get(mid, {}))
+            names.append(f"{mid}\t{clean(o.get('nm') or f0['nm'])}\t{clean(o.get('sh') or f0.get('sh', ''))}")
             lines = [f"nm={clean(o.get('nm') or f0['nm'])}", f"sh={clean(o.get('sh') or f0.get('sh', ''))}",
                      f"t={clean(o.get('t', ''))}", f"h={clean(o.get('h', ''))}", f"l={clean(o.get('l', ''))}"]
             if o.get("n"):
@@ -110,6 +114,7 @@ def main():
             txt = "\n".join(lines) + "\n"
             open(os.path.join(V, "lang", l, mid + ".txt"), "w", encoding="utf-8").write(txt)
             chars.update(txt)
+        open(os.path.join(V, "lang", l, "names.txt"), "w", encoding="utf-8").write("\n".join(names) + "\n")
     open(os.path.join(V, "lang", "langs.txt"), "w", encoding="utf-8").write(
         "".join(f"{l}\t{n}\t{FONT_OF.get(l, 'latin')}\n" for l, n in LANGS))
     # 3. polices
